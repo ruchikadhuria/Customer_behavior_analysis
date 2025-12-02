@@ -100,7 +100,9 @@ Follow the steps below if you want to explore or recreate the project:
 
 1. Clone the Repository
 git clone https://github.com/ruchikadhuria/Customer_behavior_analysis.git
+
 cd Customer_behavior_analysis
+
 
 2. Run the Python Notebook
 
