@@ -78,13 +78,21 @@ Trends
 Actionable business recommendations
 
 🛠️ Project Structure
+
 📁 customer-behavior-analysis
+
 │
+
 ├── 📓 Customer_Shopping_Behavior_Analysis.ipynb   # Python analysis notebook
+
 ├── 🗃️ customer_behavior_sql_queries.sql           # SQL business queries
+
 ├── 📊 customer_behavior_dashboard.pbix            # Power BI dashboard
+
 ├── 📄 report/                                     # Project report & presentation
+
 └── 📁 data/                                       # Dataset (CSV)
+
 
 🚀 How to Use This Project
 
